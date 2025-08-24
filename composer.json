@@ -1,0 +1,17 @@
+{
+    "name": "lbarrera/logicaphp",
+    "description": "Tarea de impleentacion de logica y areglos con php",
+    "license": "lbarrera",
+    "autoload": {
+        "psr-4": {
+            "Lbarrera\\Logicaphp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "lbarrera",
+            "email": "lbarrerac@gmail.com"
+        }
+    ],
+    "require": {}
+}
